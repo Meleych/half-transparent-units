@@ -1,0 +1,9 @@
+{
+  "name" : "half-transparent-units",
+  "displayName" : "Half transparent support units",
+  "description" : "Makes units like mono, poly and mega half transparent!",
+  "subtitle" : "Spirits or holograms?",
+  "author" : "Melushka",
+  "version" : 1.0,
+  "minGameVersion" : 157
+} 
